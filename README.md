@@ -6,12 +6,12 @@
 
 ## Current GitHub state — 2026-12-19
 
-The default `main` branch is currently documentation-only. This README was refreshed in commit `98f616db9549bf5c7c543685c9e7c304ee2c5b21`; the implementation branches are now one documentation commit behind main. The implementation exists on separate branches and has **not** been merged into `main`.
+The default `main` branch is currently documentation-only. This README was refreshed on main during the 2026-12-19 audit; implementation branches remain separate and unmerged. The implementation exists on separate branches and has **not** been merged into `main`.
 
 | Branch | Comparison with main | Contents observed |
 |---|---:|---|
-| `arena/32a30ba2-the-nightmare` | 25 commits ahead, 1 behind | Python local harness, tests, frozen-library tools, human-review queue, portable export, Android client, specialist profiles and training-example storage. |
-| `feature/android-native-conversion` | 63 commits ahead, 1 behind | Python harness, Android client, Android CI workflow, and an additional `nightmare/` core package with its own tests. |
+| `arena/32a30ba2-the-nightmare` | Separate unmerged implementation line | Python local harness, tests, frozen-library tools, human-review queue, portable export, Android client, specialist profiles and training-example storage. |
+| `feature/android-native-conversion` | Separate unmerged implementation line | Python harness, Android client, Android CI workflow, and an additional `nightmare/` core package with its own tests. |
 | `main` | Default branch | README only at the time of inspection. |
 
 - [PR #2: Integrate Android-native Nightmare implementation](https://github.com/davealone69-gif/The-nightmare-/pull/2) is open from `feature/android-native-conversion` to `main`.
